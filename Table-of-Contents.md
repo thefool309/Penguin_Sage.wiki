@@ -1,9 +1,11 @@
-1. [Project Overview](./Home.md#project-overview)  
+## 1. Home
+ - [Project Overview](./Home.md#project-overview)  
    - [What is Pi_Sage?](./Home.md#what-is-pi_sage)  
    - [Key Features](./Home.md#key-features)  
    - [Target Use Cases](./Home.md#target-use-cases)
 
-2. [Getting Started](#getting-started)  
+## 2. Setup 
+- [Getting Started](#getting-started)  
    - [Prerequisites](#prerequisites)  
    - [Installation](#installation)  
    - [Running the Project](#running-the-project)  

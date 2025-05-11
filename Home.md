@@ -1,8 +1,8 @@
 # Project Overview
 
-## What is Pi_Sage?
+## What is pi_Sage?
 
-**Pi_Sage** is a lightweight, containerized cybersecurity analysis tool designed to help users perform quick and insightful network scans using `nmap`, with results processed and visualized through a modern web interface. Built with a modular backend in Node.js and a responsive frontend using Vue + Vite, Pi_Sage bridges the gap between powerful CLI tools and user-friendly interfaces.
+**pi_Sage** is a lightweight, containerized cybersecurity analysis tool designed to help users perform quick and insightful network scans using `nmap`, with results processed and visualized through a modern web interface. Built with a modular backend in Node.js and a responsive frontend using Vue + Vite, pi_Sage bridges the gap between powerful CLI tools and user-friendly interfaces.
 
 The project emphasizes portability and developer ease-of-use by leveraging Docker, allowing users to spin up the entire application with minimal local setup. It’s designed for students, ethical hackers, sysadmins, and security enthusiasts who want a fast, understandable way to analyze network targets.
 
@@ -45,7 +45,7 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
   Quickly assess systems or networks from a browser-based dashboard instead of relying on terminal-only tooling.
 
 - **Docker Enthusiasts & DevOps Learners**  
-  Pi_Sage is a great learning tool for Docker-based development workflows, bridging front-end, back-end, and system scripting.
+  pi_Sage is a great learning tool for Docker-based development workflows, bridging front-end, back-end, and system scripting.
 
 - **Cross-Platform Developers**  
   Works on Windows, Linux, or WSL with identical containerized setups, minimizing cross-platform headaches.

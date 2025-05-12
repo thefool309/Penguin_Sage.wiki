@@ -26,10 +26,10 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
   Backend written in Node.js using `child_process` for running external tools, with support for future expansions (e.g., different tools or data visualizations).
 
 - **Designed for Local Use**  
-  Database and scan data are stored within the container by default, minimizing permissions or setup issues.
+  Database and scan data are stored within volumes by default, minimizing permissions or setup issues.
 
 - **Future Enhancements** *(roadmap items)*  
-  Plans to include advanced visualizations, historical scan tracking, and support for additional tools like `whois` or `traceroute`.
+  Plans to include advanced visualizations, historical scan tracking, and support for additional tools.
 
 ---
 
@@ -47,5 +47,5 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
 - **Docker Enthusiasts & DevOps Learners**  
   pi_Sage is a great learning tool for Docker-based development workflows, bridging front-end, back-end, and system scripting.
 
-- **Cross-Platform Developers**  
-  Works on Windows, Linux, or WSL with identical containerized setups, minimizing cross-platform headaches.
+- **Cross-Platform Developers** 
+  working, developed, and tested on Windows, Linux, and WSL.

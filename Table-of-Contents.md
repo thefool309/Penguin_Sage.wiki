@@ -35,4 +35,5 @@
    - [Code Style](#code-style)  
    - [Submitting Pull Requests](#submitting-pull-requests)
 
-## [License](https://github.com/thefool309/pi_Sage/blob/main/LICENSE)
+## License
+ - [License](https://github.com/thefool309/pi_Sage/blob/main/LICENSE)

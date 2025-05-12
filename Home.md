@@ -47,5 +47,5 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
 - **Docker Enthusiasts & DevOps Learners**  
   pi_Sage is a great learning tool for Docker-based development workflows, bridging front-end, back-end, and system scripting.
 
-- **Cross-Platform Developers** 
+- **Cross-Platform Developers**    
   working, developed, and tested on Windows, Linux, and WSL.

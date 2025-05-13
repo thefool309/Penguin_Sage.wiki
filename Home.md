@@ -17,19 +17,16 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
   Automatically parses `nmap`’s XML output into clean, structured JSON for display and further processing.
 
 - **Full Web Interface**  
-  Modern Vue-based frontend built with Vite and TypeScript for speed, clarity, and reactivity.
+  Vue-based frontend built with Vite and TypeScript for speed, clarity, and reactivity.
 
 - **Containerized Deployment**  
-  Entire app runs in Docker, making it OS-agnostic and easy to deploy or move between systems.
+  Entire app runs in Docker, making it OS-agnostic and easy to deploy or move between systems. Current supported use is Linux and WSL.
 
 - **Modular Backend**  
   Backend written in Node.js using `child_process` for running external tools, with support for future expansions (e.g., different tools or data visualizations).
 
 - **Designed for Local Use**  
   Database and scan data are stored within volumes by default, minimizing permissions or setup issues.
-
-- **Future Enhancements** *(roadmap items)*  
-  Plans to include advanced visualizations, historical scan tracking, and support for additional tools.
 
 ---
 
@@ -46,6 +43,3 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
 
 - **Docker Enthusiasts & DevOps Learners**  
   pi_Sage is a great learning tool for Docker-based development workflows, bridging front-end, back-end, and system scripting.
-
-- **Cross-Platform Developers**    
-  working, developed, and tested on Windows, Linux, and WSL.

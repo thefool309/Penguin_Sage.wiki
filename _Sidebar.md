@@ -1,8 +1,8 @@
 ## Home
-- [Project Overview](./Home.md#project-overview)  
-- [What is Pi_Sage?](./Home.md#what-is-pi_sage)  
-- [Key Features](./Home.md#key-features)  
-- [Target Use Cases](./Home.md#target-use-cases)
+- [Project Overview](https://github.com/thefool309/pi_Sage/wiki#project-overview)  
+- [What is Pi_Sage?](https://github.com/thefool309/pi_Sage/wiki#what-is-pi_sage)  
+- [Key Features](https://github.com/thefool309/pi_Sage/wiki#key-features)  
+- [Target Use Cases](https://github.com/thefool309/pi_Sage/wiki#target-use-cases)
 
 ## Setup 
 - [Getting Started](#getting-started)  

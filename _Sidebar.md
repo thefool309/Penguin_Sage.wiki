@@ -1,6 +1,6 @@
 ## Home
 - [Project Overview](./Home.md#project-overview)  
-- [What is Pi_Sage?](./Home.md#what-is-pi_sage)  
+- [What is pi_Sage?](./Home.md#what-is-pi_sage)  
 - [Key Features](./Home.md#key-features)  
 - [Target Use Cases](./Home.md#target-use-cases)
 

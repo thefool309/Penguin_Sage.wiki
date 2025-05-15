@@ -11,8 +11,9 @@
 - [Running the Project](#running-the-project)  
 - [Stopping and Cleaning Containers](#stopping-and-cleaning-containers)
 
-## Project Configuration and Architecture
-- [Architecture](#architecture)  
+## Project Configuration and Dependencies
+- [Dependencies](#Dependencies)  
+    - [Backend Dependencies]()
 - [Directory Structure](#directory-structure)  
 - [Backend Overview](#backend-overview)  
 - [Frontend Overview](#frontend-overview)  

@@ -19,6 +19,7 @@
 - [Backend Overview](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#backend-overview)
     - [Services](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#services)
     - [Routes](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#routes)
+    - [Models](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#models)
 - [Frontend Overview](#frontend-overview)  
 - [Docker Configuration](#docker-configuration)
 

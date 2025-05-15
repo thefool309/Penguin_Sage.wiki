@@ -12,8 +12,8 @@
 - [Stopping and Cleaning Containers](#stopping-and-cleaning-containers)
 
 ## Project Configuration and Dependencies
-- [Dependencies](#Dependencies)  
-    - [Backend Dependencies]()
+- [Dependencies](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#Dependencies)  
+    - [Backend Dependencies](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#backend)
 - [Directory Structure](#directory-structure)  
 - [Backend Overview](#backend-overview)  
 - [Frontend Overview](#frontend-overview)  

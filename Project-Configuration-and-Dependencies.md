@@ -4,13 +4,17 @@ The backend is built on quite a few different libraries for node.js. The center 
 
 [`Sequelize`](https://sequelize.org/docs/v6/getting-started/) is another core dependency as this enables communications with the database through easily converting typescript into SQL queries for the database. This makes communicating with the MySQL container a breeze. Their documentation is extremely robust, and their tool is extremely easy to use. 
 
-[`xml2js`](https://www.npmjs.com/package/xml2js) is another necessary piece of this puzzle. Either their documentation is lacking, or I'm blind, because it seems to only have one page, and the organization is awful. Theres plenty examples of use, but no well thought out explanations and examples of all the functions available. Most library documentation will have a list of available methods, classes, enums, etc... with pages for each one holding detailed examples for everything.
+[`xml2js`](https://www.npmjs.com/package/xml2js) is another necessary piece of this puzzle. Either their documentation is lacking, or I'm blind, because it seems to only have one page, and the organization is awful.
 
-Not `xml2js`. They seem to think that "No extensive tutorials required because you are a smart developer!" (Kubica, 2012)
+Not `xml2js`. They seem to think that
 
-I don't really find their documentation very helpful, but I may just be unknowledgable in the area of typescript and javascript. That being said the single page structure and the tone  of the quoted statement come across as dismissive rather than supportive. Being a capable developer shouldn’t mean having to compensate for unclear or poorly structured documentation. 
+*"No extensive tutorials required because you are a smart developer!"* (Kubica, 2012)
 
-A more minor dependency is [`chalk`](https://github.com/chalk/chalk) `chalk` is used to style the output in our integrated test suite. it was somewhat difficult to get imported into typescript, and I actually had to install `chalk@4` (an older version) because the newer version just wasn't working quite right. I found this in the README on their github.
+I don't really find their documentation very helpful, but I may just be unknowledgable in the area of typescript and javascript. Being a C based programmer some of the regular things in javascript and typescript I haven't handled often.
+
+ That being said the single page structure and the tone  of the quoted statement come across as dismissive rather than supportive. Being a capable developer shouldn’t mean having to compensate for unclear or poorly structured documentation. 
+
+A more minor dependency is [`chalk`](https://github.com/chalk/chalk) which is used to style the output in our integrated test suite. it was somewhat difficult to get imported into typescript, and I actually had to install `chalk@4` (an older version) because the newer version just wasn't working quite right. I found this in the README on their github.
 
  The full package.json for the backend is below
 
@@ -51,8 +55,7 @@ A more minor dependency is [`chalk`](https://github.com/chalk/chalk) `chalk` is 
 
 ### Frontend
 
-## Running in Dev Mode
+## Directory Structure
+I've chosen to represent the directory structures through diagrams. In this case I feel a picture is worth a thousand words, although I don't want to add too many pictures to the documentation.
 
-## Testing Changes
-
-## Building Frontend and Backend
+![a diagram of the directory structure](./img/pi_Sage-Directory-Structure.png)

@@ -61,7 +61,7 @@ I've chosen to represent the directory structures through diagrams. In this case
 ![a diagram of the directory structure](./img/pi_Sage-Directory-Structure.png)
 
 # Backend Overview
- ## services
+ ## Services
 
  ```ts
  runNmap(target: string | undefined): Promise<string>

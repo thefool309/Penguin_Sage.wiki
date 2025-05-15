@@ -10,7 +10,7 @@ Not xml2js. They seem to think that "No extensive tutorials required because you
 
 I don't really find their documentation very helpful, but I may just be unknowledgable in the area of typescript and javascript. With a poorly structured single page piece of documentation the attitude conveyed with their previously quoted statement feels like an excuse to be unhelpful. Yes I might be a smart developer, but that shouldn't mean that I have to work with sub-par documentation. 
 
-A more minor dependency is [`chalk`](https://github.com/chalk/chalk) chalk is used to style the output in our integrated test suite. it was somewhat difficult to get imported into typescript, and I actually had to install chalk@4 (an older version) because the newer version just wasn't working quite right. I found this in the readme on their github.
+A more minor dependency is [`chalk`](https://github.com/chalk/chalk) `chalk` is used to style the output in our integrated test suite. it was somewhat difficult to get imported into typescript, and I actually had to install `chalk@4` (an older version) because the newer version just wasn't working quite right. I found this in the README on their github.
 
  The full package.json for the backend is below
 

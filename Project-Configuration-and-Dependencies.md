@@ -1,5 +1,5 @@
-## Dependencies
-### Backend
+# Dependencies
+## Backend
 The backend is built on quite a few different libraries for node.js. The center of all this is [`child_process`](https://nodejs.org/api/child_process.html) which is the library that lets us execute terminal commands, and recieve their output. This is necessary for executing [`nmap`](https://nmap.org/).
 
 [`Sequelize`](https://sequelize.org/docs/v6/getting-started/) is another core dependency as this enables communications with the database through easily converting typescript into SQL queries for the database. This makes communicating with the MySQL container a breeze. Their documentation is extremely robust, and their tool is extremely easy to use. 
@@ -53,15 +53,15 @@ A more minor dependency is [`chalk`](https://github.com/chalk/chalk) which is us
 }
 ```
 
-### Frontend
+## Frontend
 
-## Directory Structure
+# Directory Structure
 I've chosen to represent the directory structures through diagrams. In this case I feel a picture is worth a thousand words, although I don't want to add too many pictures to the documentation.
 
 ![a diagram of the directory structure](./img/pi_Sage-Directory-Structure.png)
 
-## Backend Overview
- ### services
+# Backend Overview
+ ## services
 
  ```ts
  runNmap(target: string | undefined): Promise<string>
@@ -74,14 +74,14 @@ I've chosen to represent the directory structures through diagrams. In this case
  ```
  Helper function for `runNmap` This function parses in the scan data and converts it to json making use of xml2js. It then passes the data back to `runNmap`
  
-  ### Routes
- - `nMapRouter`  
+  ## Routes
+ ### `nMapRouter`  
  mapped to the main backend's router at `/scan`. In the future it will hold subdomains for various scan options, which will be decided by options selected by the user on the frontend. you can test the endpoint using the following command
 
    `curl http://{your_devices_ip}:3000/scan`
 
- ### Models
- - `ExampleUser`  
+ ## Models
+ ### `ExampleUser`  
  Solely made for example and testing purposes. A very simple data structure with a primary key(id) and two secondary keys other columns (fullname, email). below I have included the `init()` function for this model, and the other models that will be used.
   ```ts
   User.init(
@@ -109,7 +109,7 @@ I've chosen to represent the directory structures through diagrams. In this case
     }
   );
 ```
-- `Scan`  
+### `Scan`  
 Scan also has a one to many relationship with the "Host" model. every host has one scan and every scan has many hosts.
 ```ts
 Scan.init(
@@ -157,6 +157,8 @@ Scan.init(
     }
 )
 ```
-- `Host`
+### `Host`
 
-- `Port`
+### `Port`
+
+# Frontend Overview

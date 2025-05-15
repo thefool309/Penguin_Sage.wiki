@@ -110,7 +110,7 @@ I've chosen to represent the directory structures through diagrams. In this case
   );
 ```
 ### `Scan`  
-Scan also has a one to many relationship with the "Host" model. every host has one scan and every scan has many hosts.
+Scan also has a one to many relationship with the "Host" model. every host has one scan and every scan has many hosts. This data will come from the runstats element in the xml output from nmap.
 ```ts
 Scan.init(
     {
@@ -158,7 +158,86 @@ Scan.init(
 )
 ```
 ### `Host`
-
+This is the Host in its current state. I may modify it to align with the XML data further in the coming few days. it has a many to one relationship with Scan and a one to many relationship with port. For every one host there will be many ports.
+```ts
+Host.init(
+    {
+        id: {
+            type: DataTypes.INTEGER.UNSIGNED,
+            autoIncrement: true,
+            primaryKey: true
+            
+        },
+        ip: {
+            type: DataTypes.STRING(45),
+            allowNull: false
+        },
+        status: {
+            type: DataTypes.STRING(32), 
+            allowNull: false
+        },
+        ports: {
+            type: DataTypes.JSON,
+            allowNull: false
+        },
+        scanId: {
+            type: DataTypes.INTEGER.UNSIGNED,
+            allowNull: false
+        }
+    },
+    {
+        sequelize,
+        tableName: 'Hosts',
+        timestamps: true
+    }
+);
+```
 ### `Port`
-
+This is the Port in its current state. I may modify this one as well in the coming few days. it has a many to one relationship with host. for each port there will only be one host. There is also a unique index between the hostId and portNumber, so there isn't more than one of each port to each host.
+```ts
+Port.init(
+    {
+        id: {
+            type: DataTypes.INTEGER.UNSIGNED,
+            primaryKey: true,
+            autoIncrement: true
+        },
+        portNumber: {
+            allowNull: false,
+            type: DataTypes.INTEGER.UNSIGNED
+        },
+        protocol: {
+            type: DataTypes.STRING,
+            allowNull: false
+        },
+        state: {
+            type: DataTypes.STRING,
+            allowNull: false
+        },
+        hostId: {
+            type: DataTypes.INTEGER.UNSIGNED,
+            allowNull: false
+        },
+        serviceName: {
+            type: DataTypes.STRING,
+            allowNull: true
+        },
+        extraInfo: {
+            type: DataTypes.STRING,
+            allowNull:true
+        }
+        
+    },
+    {
+        sequelize,
+        tableName: 'ports',
+        indexes: [
+            {
+              unique: true,
+              fields: ['hostId', 'portNumber']
+            }
+          ]
+    }
+)
+```
 # Frontend Overview

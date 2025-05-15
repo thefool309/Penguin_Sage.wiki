@@ -16,9 +16,9 @@
     - [Backend Dependencies](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#backend)
     - [Frontend Dependencies](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#frontend)
 - [Directory Structure](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#directory-structure)  
-- [Backend Overview](#backend-overview)
-    - [Services]()
-    - [Routes]()
+- [Backend Overview](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#backend-overview)
+    - [Services](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#services)
+    - [Routes](https://github.com/thefool309/pi_Sage/wiki/Project-Configuration-and-Dependencies#routes)
 - [Frontend Overview](#frontend-overview)  
 - [Docker Configuration](#docker-configuration)
 

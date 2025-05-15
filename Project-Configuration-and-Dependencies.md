@@ -59,3 +59,22 @@ A more minor dependency is [`chalk`](https://github.com/chalk/chalk) which is us
 I've chosen to represent the directory structures through diagrams. In this case I feel a picture is worth a thousand words, although I don't want to add too many pictures to the documentation.
 
 ![a diagram of the directory structure](./img/pi_Sage-Directory-Structure.png)
+
+## Backend Overview
+ ### services
+
+ ```ts
+ runNmap(target: string | undefined): Promise<string>
+ ``` 
+ 
+ this function does what the name implies and runs nmap with the arguments specified in the function. I will modify this later and build a wrapper function to handle various arguments decided by options on the frontend
+
+ ```ts
+ parseAndSaveScan(filePath: string): Promise<null | any>
+ ```
+ Helper function for `runNmap` This function parses in the scan data and converts it to json making use of xml2js. It then passes the data back to `runNmap`
+  ### Routes
+ - `nMapRouter`  
+ mapped to the main backend's router at `/scan`. In the future it will hold subdomains for various scan options, which will be decided by options selected by the user on the frontend. you can test the endpoint using the following command
+
+   `curl http://{your_devices_ip}:3000/scan`

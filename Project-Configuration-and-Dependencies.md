@@ -6,7 +6,7 @@ The backend is built on quite a few different libraries for node.js. The center 
 
 [`xml2js`](https://www.npmjs.com/package/xml2js) is another necessary piece of this puzzle. Either their documentation is lacking, or I'm blind, because it seems to only have one page, and the organization is awful. Theres plenty examples of use, but no well thought out explanations and examples of all the functions available. Most library documentation will have a list of available methods, classes, enums, etc... with pages for each one holding detailed examples for everything.
 
-Not xml2js. They seem to think that "No extensive tutorials required because you are a smart developer!" (Kubica, 2012)
+Not `xml2js`. They seem to think that "No extensive tutorials required because you are a smart developer!" (Kubica, 2012)
 
 I don't really find their documentation very helpful, but I may just be unknowledgable in the area of typescript and javascript. With a poorly structured single page piece of documentation the attitude conveyed with their previously quoted statement feels like an excuse to be unhelpful. Yes I might be a smart developer, but that shouldn't mean that I have to work with sub-par documentation. 
 

@@ -20,7 +20,7 @@ The project emphasizes portability and developer ease-of-use by leveraging Docke
   Vue-based frontend built with Vite and TypeScript for speed, clarity, and reactivity.
 
 - **Containerized Deployment**  
-  Entire app runs in Docker, making it OS-agnostic and easy to deploy or move between systems. Current supported use is Linux and WSL.
+  Entire app runs in Docker, making it OS-agnostic and easy to deploy or move between systems. Current supported use is Linux. In the future I have plans to create a WSL capable version.
 
 - **Modular Backend**  
   Backend written in Node.js using `child_process` for running external tools, with support for future expansions (e.g., different tools or data visualizations).

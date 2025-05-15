@@ -40,4 +40,4 @@
 - [License](https://github.com/thefool309/pi_Sage/blob/main/LICENSE)
 
 ## Bibliography
-- [Bibliography]()
+- [Bibliography](https://github.com/thefool309/pi_Sage/wiki/Bibliography)

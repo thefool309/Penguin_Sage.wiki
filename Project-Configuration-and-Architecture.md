@@ -2,7 +2,7 @@
 ### Backend
 The backend is built on quite a few different libraries for node.js. The center of all this is `child_process` which is the library that lets us execute terminal commands, and recieve their output. This is necessary for executing `nmap`.
 
-Sequelize is another core dependency
+Sequelize is another core dependency as this enables communications with the database through easily converting typescript into SQL queries for the database. This makes communicating with the MySQL container a breeze.
 
  The full package.json for the backend is below
 

@@ -66,15 +66,98 @@ I've chosen to represent the directory structures through diagrams. In this case
  ```ts
  runNmap(target: string | undefined): Promise<string>
  ``` 
- 
+
  this function does what the name implies and runs nmap with the arguments specified in the function. I will modify this later and build a wrapper function to handle various arguments decided by options on the frontend
 
  ```ts
+ 
  parseAndSaveScan(filePath: string): Promise<null | any>
  ```
  Helper function for `runNmap` This function parses in the scan data and converts it to json making use of xml2js. It then passes the data back to `runNmap`
+ 
   ### Routes
  - `nMapRouter`  
  mapped to the main backend's router at `/scan`. In the future it will hold subdomains for various scan options, which will be decided by options selected by the user on the frontend. you can test the endpoint using the following command
 
    `curl http://{your_devices_ip}:3000/scan`
+
+ ### Models
+ - ExampleUser  
+ Solely made for example and testing purposes. A very simple data structure with a primary key(id) and two secondary keys other columns (fullname, email). below I have included the `init()` function for this model, and the other models that will be used.
+  ```ts
+  User.init(
+    {
+      id: {
+        type: DataTypes.INTEGER.UNSIGNED, // An unsigned integer.
+        autoIncrement: true,                
+        primaryKey: true,  
+                       // Primary key of the table.
+      },
+      name: {
+        type: new DataTypes.STRING(128),    // String with a max length of 128.
+        allowNull: false,                   // Cannot be null.
+      },
+      email: {
+        type: new DataTypes.STRING(128),
+        allowNull: true,
+        unique: true,                       // Must be unique.
+      },
+    },
+    {
+      initialAutoIncrement: "100",
+      tableName: 'users',   // Name of the table in the database.
+      sequelize,            // Passing the Sequelize instance.
+    }
+  );
+```
+- Scan  
+Scan also has a one to many relationship with the "Host" model. every host has one scan and every scan has many hosts.
+```ts
+Scan.init(
+    {
+        id:{
+            type: DataTypes.INTEGER.UNSIGNED,
+            autoIncrement: true,
+            primaryKey: true
+        },
+        date:{
+            type: DataTypes.DATE,
+            defaultValue: DataTypes.NOW,
+            allowNull: true
+        },
+        status:{
+            type: DataTypes.STRING,
+            allowNull: true
+        },
+        scanResults:{
+            type: DataTypes.JSON,
+            allowNull: false
+
+        },
+        duration:{
+            type: DataTypes.FLOAT.UNSIGNED,
+            allowNull: false
+        },
+        hostCount:{
+            type: DataTypes.INTEGER.UNSIGNED,
+            allowNull: false
+        },
+        hostUp:{
+            type: DataTypes.INTEGER.UNSIGNED,
+            allowNull: false
+        },
+        hostDown:{
+            type: DataTypes.INTEGER.UNSIGNED,
+            allowNull: false
+        }
+    },
+    {
+        sequelize,
+        tableName: 'scan-results',
+        timestamps: true
+    }
+)
+```
+- Host
+
+- Port

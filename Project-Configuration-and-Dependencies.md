@@ -70,7 +70,6 @@ I've chosen to represent the directory structures through diagrams. In this case
  this function does what the name implies and runs nmap with the arguments specified in the function. I will modify this later and build a wrapper function to handle various arguments decided by options on the frontend
 
  ```ts
- 
  parseAndSaveScan(filePath: string): Promise<null | any>
  ```
  Helper function for `runNmap` This function parses in the scan data and converts it to json making use of xml2js. It then passes the data back to `runNmap`
@@ -82,7 +81,7 @@ I've chosen to represent the directory structures through diagrams. In this case
    `curl http://{your_devices_ip}:3000/scan`
 
  ### Models
- - ExampleUser  
+ - `ExampleUser`  
  Solely made for example and testing purposes. A very simple data structure with a primary key(id) and two secondary keys other columns (fullname, email). below I have included the `init()` function for this model, and the other models that will be used.
   ```ts
   User.init(
@@ -110,7 +109,7 @@ I've chosen to represent the directory structures through diagrams. In this case
     }
   );
 ```
-- Scan  
+- `Scan`  
 Scan also has a one to many relationship with the "Host" model. every host has one scan and every scan has many hosts.
 ```ts
 Scan.init(
@@ -158,6 +157,6 @@ Scan.init(
     }
 )
 ```
-- Host
+- `Host`
 
-- Port
+- `Port`
